@@ -5,7 +5,8 @@ Démo d'une appli d'inventaire par scan : on compte ses articles avec l'appareil
 **Ouvrir la démo : https://demo-inventaire-amber.vercel.app/**
 
 - À ouvrir dans Safari (iPhone) ou Chrome (Android), puis autoriser la caméra.
-- Chaque appareil a sa propre liste. Rien n'est partagé : ce que vous scannez reste sur votre appareil.
+- Chaque appareil a sa propre liste. Ce que vous scannez reste sur votre appareil.
+- « Compter par photo » envoie la photo du rayon à l'IA de Google (Gemini). Évitez d'y montrer des personnes.
 - Pour un produit alimentaire inconnu, seul le code-barres est envoyé à Open Food Facts, qui renvoie un nom.
 
 Cette page est fabriquée automatiquement ; ne la modifiez pas à la main.
