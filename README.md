@@ -2,7 +2,7 @@
 
 Démo d'une appli d'inventaire par scan : on compte ses articles avec l'appareil photo du téléphone.
 
-**Ouvrir la démo : https://noveradrone.github.io/demo-inventaire/**
+**Ouvrir la démo : https://demo-inventaire-amber.vercel.app/**
 
 - À ouvrir dans Safari (iPhone) ou Chrome (Android), puis autoriser la caméra.
 - Chaque appareil a sa propre liste. Rien n'est partagé : ce que vous scannez reste sur votre appareil.
